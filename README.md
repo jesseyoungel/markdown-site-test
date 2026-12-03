@@ -11,4 +11,4 @@ This is my first website. I made it with Markdown, GitHub and Flowershow.
 Every change I save on GitHub shows up on the site.
 
 > [!info]
-> This site is new. I add something to it every day. Come back soon!
+> 🚧 This site is new. I add something to it every day. Come back soon!
